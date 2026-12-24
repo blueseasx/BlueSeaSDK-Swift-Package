@@ -45,8 +45,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaSDK",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.0/BlueSeaSDK.xcframework.zip",
-                checksum: "8af5faae3b80635af73b72b6d193e10090b7f9e735ef36db64114866ffe2a214"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/BlueSeaSDK.xcframework.zip",
+                checksum: "60b5040b3ec4ea74dbcd47d05380fae9a30f2aeb7160f96103c9f0da99bb4d45"
             ),
         ]
 )
